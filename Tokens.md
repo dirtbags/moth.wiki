@@ -10,6 +10,6 @@ Because the `answer` endpoint wants category, points, and answer, we can craft J
 
     ${category}:${points}:${answer}
 
-The JavaScript can then submit this to the `answer` endpoint, just like a puzzle.
+The JavaScript can pull this "token" apart and submit the three values to the `answer` endpoint, just like a puzzle.
 
 Because MOTH will accept answers for questions that have not yet been "unlocked", and because the puzzles list does not consider the list of answers, a "tokens-only" mothball can be created that consists solely of `answers.txt`, and it will work the same as tokens.
