@@ -1,1 +1,0 @@
-This is where we write down some sort of tips and tricks, I guess?
